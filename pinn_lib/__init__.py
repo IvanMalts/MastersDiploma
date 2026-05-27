@@ -1,0 +1,60 @@
+from .inference import DeepONetPredictor, PINNPredictor
+from .models import DeepONet, FNN, FourierFeatureNetwork, PFNN, create_model
+from .problems.operator_learning import (
+    DeepONetRichardsProblem,
+    OperatorDataset,
+    RichardsOperatorProblem,
+    build_richards_operator_dataset,
+    load_openfoam_operator_dataset,
+)
+from .problems.richards import (
+    BoundaryCondition,
+    BoundaryCondition2D,
+    InitialCondition,
+    RectangularDomain2D,
+    Richards1DProblem,
+    Richards2DProblem,
+    SoilParameters,
+    TrainableSoilParameters,
+    get_soil_parameters,
+    load_richards_measurements,
+)
+from .trainer import (
+    DeepONetTrainer,
+    SupervisedTrainingConfig,
+    SupervisedTrainingHistory,
+    Trainer,
+    TrainingConfig,
+    TrainingHistory,
+)
+
+__all__ = [
+    "BoundaryCondition",
+    "BoundaryCondition2D",
+    "DeepONet",
+    "DeepONetPredictor",
+    "DeepONetRichardsProblem",
+    "DeepONetTrainer",
+    "FNN",
+    "FourierFeatureNetwork",
+    "InitialCondition",
+    "OperatorDataset",
+    "PFNN",
+    "PINNPredictor",
+    "RectangularDomain2D",
+    "RichardsOperatorProblem",
+    "Richards1DProblem",
+    "Richards2DProblem",
+    "SoilParameters",
+    "SupervisedTrainingConfig",
+    "SupervisedTrainingHistory",
+    "Trainer",
+    "TrainableSoilParameters",
+    "TrainingConfig",
+    "TrainingHistory",
+    "build_richards_operator_dataset",
+    "create_model",
+    "get_soil_parameters",
+    "load_openfoam_operator_dataset",
+    "load_richards_measurements",
+]
